@@ -1,5 +1,31 @@
 # 幻连 VPN（演示版）· PhantomLink Fake VPN
 
+> ## ⚠️⚠️⚠️ 严正声明 · READ THIS FIRST ⚠️⚠️⚠️
+>
+> **这是一个模拟程序。这不是一个 VPN。**
+>
+> 本仓库及其发布的可执行文件是一个**纯界面假程序**。它：
+>
+> - **不会连接任何服务器**——源码中没有任何 socket、WinHTTP、WinINet 或网络相关调用；
+> - **不提供任何代理、隧道、加密通信或流量转发能力**；
+> - **不能访问任何被限制的网站，不具备任何科学上网功能**；
+> - 界面上显示的节点名称、国家地区、延迟、抖动、丢包、虚拟 IP、上下行速率、累计流量、在线时长、握手日志，**全部由本地随机数生成器与计时器凭空编造**，与实际网络状况**没有任何关系**；
+> - 所谓"隧道已建立""加密协商成功"只是界面文字变化，**你的真实网络状态不会因此改变分毫**。
+>
+> **本项目仅用于 Win32 / GDI+ 界面编程练习与娱乐。** 阅读到这里，即视为你已明确知悉上述事实。
+>
+> **严禁**将本程序用于以下用途，由此产生的一切后果由使用者自行承担，本项目作者概不负责：
+>
+> 1. 冒充真实 VPN、伪装成具备网络穿透或加密能力的安全工具；
+> 2. 欺骗、误导他人使其相信已经获得隐私保护或已"翻墙"成功；
+> 3. 用于任何诈骗、售卖、引流、伪造截图取证等违法或侵权场景；
+> 4. 规避所在机构、企业或地区的网络管理规定，或为违法行为提供虚假的"已加密"证据。
+>
+> 请勿移除程序内的"演示版 · 无任何真实网络功能"标识后重新分发。
+> 若你需要真实的隐私保护或网络访问能力，请使用正规、合法、可审计的商用 VPN 服务。
+
+---
+
 一个**纯界面演示**的假 VPN 客户端：单文件、无安装包、**不含任何网络代码**。
 所有节点、延迟、IP、速率、流量、日志都由本地随机数和计时器编造，只为还原一个"看起来很专业"的 VPN 界面。
 
@@ -10,6 +36,8 @@
 未签名 exe 首次运行会被 SmartScreen 提示"未知发布者"，属正常现象；可自行编译源码验证。
 
 A Win32 + GDI+ self-drawn fake VPN client. **Zero network code.** Every number you see is fabricated locally.
+
+**This is a simulation, not a VPN.** It cannot proxy, tunnel, encrypt, or bypass anything. Do not present it as a real VPN or use it to mislead anyone about their actual network or privacy status. See the notice above (Chinese) for the full disclaimer.
 
 ## 技术特点
 
@@ -84,3 +112,5 @@ cl /EHsc /O2 /MT /utf-8 /std:c++14 /W3 /Fe:build\PhantomLink.exe fake_vpn.cpp bu
 ## License
 
 MIT
+
+授权仅涵盖本仓库中的源代码与资源文件本身。**MIT 授权不构成任何暗示**：本程序不是 VPN、不具备网络能力，也不得被用于上文严正声明中列明的任何误导或违法用途。使用者需自行对使用行为负责。
