@@ -1,0 +1,18 @@
+# build outputs
+build/
+bsd/
+*.exe
+*.obj
+*.res
+*.ilk
+*.pdb
+
+# generated previews
+logo_preview.png
+
+# editor / OS
+.vs/
+.vscode/
+*.user
+Thumbs.db
+desktop.ini
