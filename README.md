@@ -6,6 +6,9 @@
 > ⚠️ 本项目是界面编程练习 / 娱乐彩蛋，**不是**科学上网工具，不具备任何代理、隧道、加密通信能力。
 > 请勿用于伪装成真实 VPN 从事误导或违法用途。
 
+**下载体验版**：[Releases](https://github.com/qwq-qwq-136/phantomlink-fake-vpn/releases) → `PhantomLink-v1.0-win-x64.exe`（单文件、免安装，64 位 Windows 10 / 11）。
+未签名 exe 首次运行会被 SmartScreen 提示"未知发布者"，属正常现象；可自行编译源码验证。
+
 A Win32 + GDI+ self-drawn fake VPN client. **Zero network code.** Every number you see is fabricated locally.
 
 ## 技术特点
